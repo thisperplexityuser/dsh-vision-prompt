@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Vision prompt",
+    "description": "Lets the agent set a custom prompt for the next read_image call instead of the gateway's default vision prompt. Registers the vision_prompt tool and hooks the result of the built-in read_image tool: when a prompt is pending for the session, the image is sent to a vision-capable model through OmniRoute with exactly that prompt, and the model receives a text description instead of the image. Without a prompt, read_image behaves as before. Requires an OmniRoute API key reference (default OMNI_SERVER_API_KEY) in the DSH credential store."
+  }
+}

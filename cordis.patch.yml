@@ -1,0 +1,6 @@
+# dsh-vision-prompt bundle patch.
+# Mounts the host plugin that registers `vision_prompt` and hooks `read_image`
+# results so a prompt set for the next image replaces the gateway's default one.
+- insert:
+    - id: vision-prompt
+      name: dsh-vision-prompt
