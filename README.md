@@ -50,8 +50,8 @@ for the `vision-prompt` row:
 | `baseURL` | `https://omni.this0user.tr/v1` | OmniRoute OpenAI-compatible endpoint |
 | `apiKeyEnv` | `OMNI_SERVER_API_KEY` | Credential reference in the DSH credential store; a process environment variable of the same name is the fallback |
 | `model` | `cmd/deepseek/deepseek-v4-flash-vision-exp-high` | Vision-capable model used for the custom analysis |
-| `maxTokens` | `65536` | Output budget for the vision answer (the default reasoning model spends part of it on reasoning; 4096 cut off answers on detailed schematics) |
-| `timeoutMs` | `300000` | Request timeout for one image (a detailed high-reasoning answer can take ~100 s) |
+| `maxTokens` | `131072` | Output budget for the vision answer (the default reasoning model spends part of it on reasoning; 4096 cut off answers on detailed schematics) |
+| `timeoutMs` | `900000` | Request timeout for one image (a detailed high-reasoning answer can take ~100 s) |
 
 The model must be vision-capable on OmniRoute, otherwise the request would go
 through OmniRoute's Vision Bridge again with its own prompt instead of the
